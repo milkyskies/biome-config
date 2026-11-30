@@ -20,7 +20,7 @@ Add a project `biome.json` that extends the base — the GritQL plugin comes alo
 
 ```json
 {
-	"$schema": "https://biomejs.dev/schemas/2.4.15/schema.json",
+	"$schema": "https://biomejs.dev/schemas/latest/schema.json",
 	"extends": ["@milkyskies/biome-config/biome.json"]
 }
 ```
